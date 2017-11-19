@@ -12,4 +12,4 @@ To the right of the weather board is the Analog to digital converter (with the b
 
 Just below the ADC is the AM2315 temperature and humidity sensor. This sensor sits on the I2C buss. The sensor will be used to provide "Outside Temperature" and humidity. 
 
-Finally the small board on its side on the right side of the picture (just to the left of the AM2315) is a "grove" I2C buss. It is just used to extend the I2C buss. There are no active components on this board. It is used to allow more components to be connected to the I2C buss using "grove" connectors.
+Finally the small board on its side on the right side of the picture (just to the left of the AM2315) is a "grove" I2C buss. It is used to extend the I2C buss. There are no active components on this board. It is used to allow more components to be connected to the I2C buss using "grove" connectors.
