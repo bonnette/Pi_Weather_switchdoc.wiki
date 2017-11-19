@@ -7,3 +7,4 @@ There a two reasons I wanted to do this:
 1) Switchdoc Labs already created code that does most of this, but I found it to be too complex for what I want to do. Their code did a lot of plot generation and storing of data in a database. All I want to do is get data off of the sensors and display them on a web page.
 
 2) I know nothing about python and very little about LINUX (UNIX) so I thought it would be a good way to learn.
+
