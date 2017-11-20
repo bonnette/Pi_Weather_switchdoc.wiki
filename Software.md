@@ -16,3 +16,7 @@ Here is a list of the things I believe to be true:
 - If you want to know what the library can accomplish for you. Simple read it. Also, look on line for examples of its use. Adafruit.com and switchdoc.com have many examples that you can examine.
 
 - When you wish to execute a python program you type "sudo python program.py".
+
+- Never disconnect power or, abruptly turn off the Raspberry pi. You can loose data or even corrupt the SD card.
+
+- Always gently shutdown the Pi using the shutdown command "sudo shutdown -h now"
