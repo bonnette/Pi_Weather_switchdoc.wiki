@@ -1,6 +1,6 @@
-Look under the code tab in this repository you will find a picture (HW.jpg)
+![Pi Photo](https://github.com/bonnette/Pi_Weather_switchdoc/blob/master/HW.JPG)
 
-If you open this file you will see the components of the weather station.
+The photo shows the hardware used in this project.
 
 At the top of the photo are the wind speed (anemometer) and wind direction sensors. This group of sensors is called the weather rack.
 
