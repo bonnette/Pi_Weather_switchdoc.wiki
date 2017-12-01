@@ -1,4 +1,4 @@
-The file "index.html" is placed in the "/var/www/html" directory on the raspberry pi.
+The file "index.html" is placed in the "/var/www/html" directory on the Raspberry Pi.
 
 Each time you visit the web server on the pi. This file is accessed and its contents are executed within the browser.
 
