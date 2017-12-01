@@ -19,4 +19,14 @@ Here is a list of the things I believe to be true:
 
 - Never disconnect power or, abruptly turn off the Raspberry pi. You could corrupt the SD card and lose data.
 
-- Always gently shutdown the Pi using one of these commands: "sudo poweroff" or "sudo shutdown -h now". Then wait for the green activity light to turn off.  
+- Always gently shutdown the Pi using one of these commands: "sudo poweroff" or "sudo shutdown -h now". Then wait for the green activity light to turn off. 
+
+# Other supporting repositories
+
+In addition to this repository. There are two other repositories that support this project. 
+
+- ### WeatherClient 
+Is a project that creates a stand alone weather monitor center using an ESP8266 (Arduino) along with an OLED display to report the current weather conditions coming from the Pi Weather Rack..
+
+- ### PC_WeatherClient
+Is a project that creates a Windows application that continuously reports the weather coming from the Pi Weather Rack
