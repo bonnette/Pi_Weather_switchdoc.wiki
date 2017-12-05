@@ -7,7 +7,7 @@ In Windows there are libraries that provide reusable code that you can use to ac
 Remember, I don't know much about python so what I tell you next is from my limited experience.
 Here is a list of the things I believe to be true:
  
-- When you write a python program you should add a ".py" to the file name. Example my file for for querying the weather sensors is called "getwthr.py)
+- When you write a python program you should add a ".py" to the file name. Example my file for for querying the weather sensors is called "getwthr.py"
 
 - Libraries need to be in the same directory as your main program. Now, this is probably not true, and I'm sure if I researched more I would find a way for this not to be the case.
 
